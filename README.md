@@ -23,14 +23,13 @@ This is a solution to the [Product preview card component challenge on Frontend 
 
 ### The challenge
 
-Users should be able to:
 
-The challenge for me was the resizing of the image so that it can feel the same size as the desktop design.
-For the mobile design I am proud to say I am on a great journey.
-Ofcourse I would love some help with the standard image design.
-If any developer with a perspective on how to go about in designing images.
-Oh yeah the other challange was lengthing my words. 
-For the item icon the words were a tad bit tall in the design.
+- The challenge for me was the resizing of the image so that it can feel the same size as the desktop design.
+- For the mobile design I am proud to say I am on a great journey.
+- Ofcourse I would love some help with the standard image design.
+- If any developer with a perspective on how to go about in designing images.
+- Oh yeah the other challange was lengthing my words. 
+- For the item icon the words were a tad bit tall in the design.
 
 ### Screenshot
 
@@ -39,8 +38,8 @@ For the item icon the words were a tad bit tall in the design.
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [My Github page](https://github.com/kamogelo-29/Product-view-card)
+- Live Site URL: [Add live site URL here](https://kamogelo-29.github.io/Product-view-card/)
 
 ## My process
 
