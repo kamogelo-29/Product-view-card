@@ -1,0 +1,176 @@
+@font-face {
+    font-family: 'Fraunces';
+    src: url('./fonts/Fraunces/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf') format('truetype');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url('./fonts/Montserrat/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-weight: 500 700;
+    font-display: swap;
+}
+
+:root{
+
+    /* primary colors */
+    --Green-500: hsl(158, 36%, 37%);
+    --Green-700: hsl(158, 42%, 18%);
+
+    /* Neutral */
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 14px;
+    padding-block: 1.2rem;
+    min-height: 100vh;
+    background-color: var(--Cream);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    width: min(90%, 600px);
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    margin: 10rem auto;
+    background-color: var(--White);
+    color: var(--Grey);
+}
+
+
+
+.item-image > img{
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-top-left-radius: 0.5rem ;
+    border-top-right-radius: 0.5rem;
+    
+}
+
+.item-container{
+    padding-inline: 2rem;
+    width: 100%;
+
+}
+
+.item-category{
+    letter-spacing: 0.3rem;
+    text-transform: uppercase;
+    padding: 1.3rem 0rem;
+    font-size: clamp(0.975vh, 2vw, 0.8rem); /*I had to play with the view height to size up the item category*/
+    font-family: Montserrat, 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    margin-inline: 0.2rem;
+}
+
+.item-name{
+    font-family: Fraunces, 'Courier New', Courier, monospace;
+    font-weight: 700;
+    font-size: clamp(1.9rem, 3vw, 2rem);
+    color: var(--Black);
+    line-height: 1;
+    
+}
+
+.item-descriptions{
+    font-family: Montserrat, Arial, Helvetica, sans-serif;
+    font-size: clamp(0.8rem, 2vw, 0.9rem);
+    line-height: 1.5;
+    word-spacing: 0.3rem;
+    /* border: 1px solid black; */
+    margin-inline: 0.2rem;
+    margin-block-start: 1.2rem;
+    margin-block-end: 1rem;
+}
+
+.item-prices{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-inline: 0.2rem;
+    margin-block-end: 1rem;
+    
+}
+
+.item-prices > .item-current-price{
+    color: var(--Green-500);
+    font-family: Fraunces;
+    font-size: clamp(1.6rem, 3vw, 1.9rem);
+    font-weight: 700;
+}
+
+.checkout-btn{
+    background-color: var(--Green-500);
+    color: var(--White);
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 0.9rem;
+    width: 100%;
+    padding: 0.9rem 0.5rem;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    /* margin-block-end: 0.5rem; */
+    border: none;
+}
+
+button:active{
+    background-color: var(--Green-700);
+    cursor: pointer;
+}
+
+@media  (orientation: landscape) and (399px <= width <= 1440px ) {
+    main{
+        display: flex;
+        flex-direction: row;  
+    }
+
+    .item-container{
+        padding-inline: unset;
+    }
+
+    .item-category{
+        margin-block-start: -2rem;
+        margin-inline: 1.1rem;
+    }
+
+   
+
+    .item-name{
+        margin-inline: 1.9rem;
+        font-size: 2rem;
+    }
+
+    .item-descriptions{
+        margin-inline: 2rem;
+    }
+
+    .item-prices{
+        margin-inline: 1.9rem;
+    }
+
+    .checkout-btn{
+        width: 80%;
+        margin: 0 auto;
+        margin-block-start: 2rem;
+        margin-block-end: -1rem;
+    }
+    
+}
